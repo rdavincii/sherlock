@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rdavincii.github.io/sherlock/sitemap.xml

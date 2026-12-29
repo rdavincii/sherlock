@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIM &amp; Revit Modelling Services in Malaysia | Sherlock</title>
+<meta name="description" content="Turn 2D drawings, PDFs or sketches into accurate Revit models. BIM modelling, custom Revit families and templates, and 3D renders, from a studio in Malaysia.">
+<!-- ADDRESS: when the site moves, replace https://rdavincii.github.io/sherlock/ in index.html, bim.html, robots.txt and sitemap.xml -->
+<link rel="canonical" href="https://rdavincii.github.io/sherlock/bim.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="Sherlock">
+<meta property="og:title" content="BIM &amp; Revit Modelling Services in Malaysia | Sherlock">
+<meta property="og:description" content="Turn 2D drawings, PDFs or sketches into accurate Revit models. BIM modelling, custom Revit families and templates, and 3D renders, from a studio in Malaysia.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rdavincii.github.io/sherlock/bim.html">
+<meta property="og:image" content="https://rdavincii.github.io/sherlock/assets/img/share-bim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Render of a one-and-a-half-storey house modelled in Revit">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" id="themeColor" content="#0a0c11">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Geist:wght@300..700&family=Geist+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Iso&text=BIM&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://rdavincii.github.io/sherlock/#sherlock",
+   "name": "Sherlock",
+   "url": "https://rdavincii.github.io/sherlock/",
+   "logo": "https://rdavincii.github.io/sherlock/assets/logos/sherlock-icon-512.png"
+  },
+  {
+   "@type": "Service",
+   "@id": "https://rdavincii.github.io/sherlock/bim.html#service",
+   "name": "BIM and Revit modelling",
+   "serviceType": "BIM modelling",
+   "url": "https://rdavincii.github.io/sherlock/bim.html",
+   "image": "https://rdavincii.github.io/sherlock/assets/img/share-bim.jpg",
+   "description": "Revit modelling, custom Revit families and templates, and 3D visualisation from 2D drawings, PDFs or sketches.",
+   "provider": {
+    "@id": "https://rdavincii.github.io/sherlock/#sherlock"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Malaysia"
+    },
+    "Worldwide"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Sherlock",
+     "item": "https://rdavincii.github.io/sherlock/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "BIM modelling",
+     "item": "https://rdavincii.github.io/sherlock/bim.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#top">Skip to content</a>
+
+<!-- CAD crosshair that follows the pointer across the whole page -->
+<div class="cursor" id="cursor" aria-hidden="true" translate="no">
+  <span class="ch-x"></span><span class="ch-y"></span>
+  <span class="ch-readout" id="chReadout"></span>
+</div>
+
+<!-- Scroll ruler with one tick per sheet -->
+<aside class="ruler" id="ruler" aria-hidden="true">
+  <span class="ruler-line"></span>
+  <span class="ruler-fill"></span>
+  <span class="ruler-mark"></span>
+  <span class="ruler-read" id="rulerRead">000%</span>
+</aside>
+
+<header class="nav" id="nav">
+  <div class="brand-set">
+    <a class="brand" href="index.html" aria-label="Sherlock, home page"><svg class="brand-logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="13.5" cy="13.5" r="9" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M20.4 20.4 28 28" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><path d="M8.7 12.3a5 5 0 0 1 3.6-3.6" fill="none" stroke="#ff4d1c" stroke-width="2.2" stroke-linecap="round"/></svg><span class="brand-word" translate="no">Sherlock</span></a>
+    <a class="brand-sub" href="#top" aria-label="BIM service, top of this page" translate="no">/ BIM</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <nav class="nav-links" id="navLinks" aria-label="Sections">
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#model">3D model</a>
+    <a href="#process">Process</a>
+    <a href="#about">About</a>
+    <a class="nav-cta" href="#contact">Start a project</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero" data-tone="dark">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="blob blob-c"></span>
+      <span class="grain"></span>
+    </div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy" id="heroCopy">
+        <p class="eyebrow rise" style="--d:0"><span class="dot"></span>Sherlock · BIM service · Malaysia · Taking on projects</p>
+        <h1 data-split>From 2D drawings to a <span class="iso" translate="no">BIM</span> model you can build from.</h1>
+        <p class="lede rise" style="--d:4">I’m Syamim Zikrie. I <span class="hl">model buildings in Revit</span>, create the <span class="hl">custom families and templates</span> your project is missing, and turn the model into <span class="hl">renders and walkthroughs</span> your clients understand.</p>
+        <div class="cta-row rise" style="--d:5">
+          <a class="btn btn-solid" data-magnet href="mailto:syamimzikrie@gmail.com?subject=Project%20enquiry&amp;body=Hi%20Syamim%2C%0D%0A%0D%0AProject%3A%0D%0ADrawings%20I%20already%20have%3A%0D%0AWhat%20I%20need%20back%3A%0D%0ADeadline%3A%0D%0A%0D%0AThanks%2C%0D%0A">Email me about a project</a>
+          <a class="btn btn-ghost" data-magnet href="#work">See selected work <span class="arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <figure class="viewport rise" style="--d:3">
+        <span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span>
+        <div class="viewport-img"><img id="heroImg" src="assets/img/kami-lounge-tall.webp" width="720" height="900" fetchpriority="high" alt="Render of the Kami House lounge and staircase, modelled in Revit"></div>
+        <figcaption>
+          <span>Kami House, lounge</span>
+          <span class="mono">Render from the BIM model</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap">
+      <dl class="facts">
+        <div class="rise" style="--d:5"><dt>Since 2024</dt><dd>Full-time in BIM delivery at a major Malaysian infrastructure contractor</dd></div>
+        <div class="rise" style="--d:6"><dt>ISO&nbsp;19650</dt><dd>BSI-assessed in BIM Fundamentals and Part 2, Project Delivery</dd></div>
+        <div class="rise" style="--d:7"><dt>Revit 2025</dt><dd>Autodesk Authorized Training Center course, basic to advanced</dd></div>
+        <div class="rise" style="--d:8"><dt>3 languages</dt><dd>English, Bahasa Melayu and working Mandarin</dd></div>
+      </dl>
+    </div>
+
+    <div class="marquee" id="marquee">
+      <div class="marquee-view" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="tool" translate="no" data-tool="revit">Revit</span>
+        <span class="tool" translate="no" data-tool="navisworks" data-letter="N">Navisworks</span>
+        <span class="tool" translate="no" data-tool="autocad">AutoCAD</span>
+        <span class="tool" translate="no" data-tool="acc">Autodesk Construction Cloud</span>
+        <span class="tool" translate="no" data-tool="civil3d" data-letter="C">Civil 3D</span>
+        <span class="tool" translate="no" data-tool="infraworks" data-letter="I">InfraWorks</span>
+        <span class="tool" translate="no" data-tool="twinmotion">Twinmotion</span>
+        <span class="tool" translate="no" data-tool="unreal">Unreal Engine</span>
+        <span class="tool" translate="no" data-tool="enscape" data-letter="E">Enscape</span>
+        <span class="tool" translate="no" data-tool="fuzor" data-letter="F">Fuzor</span>
+        <span class="tool" translate="no" data-tool="sketchup">SketchUp</span>
+        <span class="tool" translate="no" data-tool="blender">Blender</span>
+        <span class="tool" translate="no" data-tool="revit">Revit</span>
+        <span class="tool" translate="no" data-tool="navisworks" data-letter="N">Navisworks</span>
+        <span class="tool" translate="no" data-tool="autocad">AutoCAD</span>
+        <span class="tool" translate="no" data-tool="acc">Autodesk Construction Cloud</span>
+        <span class="tool" translate="no" data-tool="civil3d" data-letter="C">Civil 3D</span>
+        <span class="tool" translate="no" data-tool="infraworks" data-letter="I">InfraWorks</span>
+        <span class="tool" translate="no" data-tool="twinmotion">Twinmotion</span>
+        <span class="tool" translate="no" data-tool="unreal">Unreal Engine</span>
+        <span class="tool" translate="no" data-tool="enscape" data-letter="E">Enscape</span>
+        <span class="tool" translate="no" data-tool="fuzor" data-letter="F">Fuzor</span>
+        <span class="tool" translate="no" data-tool="sketchup">SketchUp</span>
+        <span class="tool" translate="no" data-tool="blender">Blender</span>
+      </div>
+      </div>
+      <button class="marquee-toggle" id="marqueeBtn" type="button" aria-pressed="false" aria-label="Pause the moving list of software"></button>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sheet" id="services" data-sheet="A-100">
+    <div class="wrap">
+      <div class="sheet-head draw">
+        <span class="bubble">A</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet A-100</span>
+      </div>
+      <div class="sheet-title">
+        <h2 data-split>Three things I can take off your plate.</h2>
+        <p class="reveal">Hire me for one, or for the whole chain <span class="hl">from first drawing to final render</span>.</p>
+      </div>
+
+      <ol class="services">
+        <li class="service reveal">
+          <div class="service-tag">
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 3.5 7.2v9.6L12 21.5l8.5-4.7V7.2L12 2.5Z"/><path d="m3.5 7.2 8.5 4.7 8.5-4.7M12 11.9v9.6"/></svg>
+            </span>
+            <span class="service-idx"><b>01</b> / 03</span>
+          </div>
+          <div class="service-main">
+            <h3>BIM modelling</h3>
+            <p>Send me 2D drawings, PDFs or hand sketches. I build an <span class="hl">accurate Revit model</span> in architecture, structure or MEP, then produce the plans, sections and elevations straight from it, so the <span class="hl">drawings always agree</span> with each other.</p>
+            <p class="tools" data-stagger>
+              <span class="tool" translate="no" data-tool="revit">Revit</span>
+              <span class="tool" translate="no" data-tool="autocad">AutoCAD</span>
+              <span class="tool" translate="no" data-tool="navisworks" data-letter="N">Navisworks</span>
+              <span class="tool" translate="no" data-tool="acc">Construction Cloud</span>
+            </p>
+          </div>
+          <div class="service-side">
+            <h4>Key deliverables</h4>
+            <ul class="keypoints" data-stagger>
+              <li>Revit model at an agreed level of detail</li>
+              <li>Plans, sections and elevations on titled sheets</li>
+              <li>Schedules taken from the model</li>
+              <li>PDF, DWG and NWC exports</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="service reveal">
+          <div class="service-tag">
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><path d="M17 13.5v7M13.5 17h7"/></svg>
+            </span>
+            <span class="service-idx"><b>02</b> / 03</span>
+          </div>
+          <div class="service-main">
+            <h3>Revit families &amp; templates</h3>
+            <p><span class="hl">Custom parametric families</span> for the things the standard library doesn’t have, such as gates, fittings, drainage and equipment. Plus <span class="hl">project templates and title blocks</span>, so every sheet your team issues looks like it came from one office.</p>
+            <p class="tools" data-stagger>
+              <span class="tool" translate="no" data-tool="revit">Revit Family Editor</span>
+              <span class="tool" translate="no" data-tool="dynamo" data-letter="D">Dynamo</span>
+            </p>
+          </div>
+          <div class="service-side">
+            <h4>Key deliverables</h4>
+            <ul class="keypoints" data-stagger>
+              <li>Parametric families with clean, named parameters</li>
+              <li>Title blocks and sheet templates</li>
+              <li>Project templates with view, tag and line standards</li>
+              <li>File naming that follows ISO&nbsp;19650 practice</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="service reveal">
+          <div class="service-tag">
+            <span class="service-ico">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </span>
+            <span class="service-idx"><b>03</b> / 03</span>
+          </div>
+          <div class="service-main">
+            <h3>3D visualisation</h3>
+            <p>Still renders and walkthrough videos made <span class="hl">directly from the model</span>, so owners and buyers can see the space <span class="hl">before anything is built</span>, and compare finishes before anything is ordered.</p>
+            <p class="tools" data-stagger>
+              <span class="tool" translate="no" data-tool="twinmotion">Twinmotion</span>
+              <span class="tool" translate="no" data-tool="unreal">Unreal Engine</span>
+              <span class="tool" translate="no" data-tool="enscape" data-letter="E">Enscape</span>
+              <span class="tool" translate="no" data-tool="fuzor" data-letter="F">Fuzor</span>
+            </p>
+          </div>
+          <div class="service-side">
+            <h4>Key deliverables</h4>
+            <ul class="keypoints" data-stagger>
+              <li>Exterior and interior still renders</li>
+              <li>Walkthrough and flythrough videos</li>
+              <li>Material, colour and lighting options side by side</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="sheet sheet-alt" id="work" data-sheet="A-200">
+    <div class="wrap">
+      <div class="sheet-head draw">
+        <span class="bubble">B</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet A-200</span>
+      </div>
+      <div class="sheet-title">
+        <h2 data-split>Selected work.</h2>
+        <p class="reveal">Personal residential projects, each <span class="hl">modelled in Revit</span> and rendered from the same model. <span class="hint-hover">Every image starts as a line drawing. Hover to render it, click to enlarge.</span><span class="hint-touch">Tap any image to enlarge it.</span></p>
+      </div>
+
+      <article class="project reveal">
+        <header class="project-head">
+          <p class="project-no">B1</p>
+          <h3 translate="no">Kami House</h3>
+          <dl class="project-meta">
+            <div><dt>Type</dt><dd>Two-storey residence</dd></div>
+            <div><dt>Scope</dt><dd>Revit model, interior renders</dd></div>
+            <div><dt>Software</dt><dd>Revit, Twinmotion</dd></div>
+          </dl>
+        </header>
+        <a class="to-model" href="#houses" data-house="kami">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></svg>
+          <span>Open this house as a 3D model</span>
+        </a>
+        <div class="gallery g-five" data-stagger>
+          <button class="shot" data-full="assets/img/kami-living.webp" data-caption="Kami House · Living area and open stair">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/kami-living-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/kami-living-sm.webp" width="800" height="450" alt="Render of an open-plan living area with a floating staircase" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Living area</span>
+          </button>
+          <button class="shot" data-full="assets/img/kami-lounge.webp" data-caption="Kami House · Lounge">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/kami-lounge-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/kami-lounge-sm.webp" width="800" height="450" alt="Render of a lounge with leather sofas and timber floor" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Lounge</span>
+          </button>
+          <button class="shot" data-full="assets/img/kami-bedroom.webp" data-caption="Kami House · Master bedroom">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/kami-bedroom-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/kami-bedroom-sm.webp" width="800" height="450" alt="Render of a master bedroom with timber floor" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Master bedroom</span>
+          </button>
+          <button class="shot" data-full="assets/img/kami-kitchen.webp" data-caption="Kami House · Kitchen">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/kami-kitchen-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/kami-kitchen-sm.webp" width="800" height="450" alt="Render of a galley kitchen with full-height cabinets" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Kitchen</span>
+          </button>
+          <button class="shot" data-full="assets/img/kami-bathroom.webp" data-caption="Kami House · Master bathroom">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/kami-bathroom-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/kami-bathroom-sm.webp" width="800" height="450" alt="Render of a bathroom with a freestanding bathtub" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Master bathroom</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <header class="project-head">
+          <p class="project-no">B2</p>
+          <h3>1½-storey house</h3>
+          <dl class="project-meta">
+            <div><dt>Type</dt><dd>Split-level residence</dd></div>
+            <div><dt>Scope</dt><dd>Architecture and structure models, renders, kitchen options</dd></div>
+            <div><dt>Software</dt><dd>Revit, Twinmotion</dd></div>
+          </dl>
+        </header>
+        <a class="to-model" href="#houses" data-house="plf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></svg>
+          <span>Open this house as a 3D model</span>
+        </a>
+        <div class="gallery g-four" data-stagger>
+          <button class="shot" data-full="assets/img/plf-exterior.webp" data-caption="1½-storey house · Front elevation">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/plf-exterior-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/plf-exterior.webp" width="1600" height="900" alt="Exterior render of a split-level house with a covered porch" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Front elevation</span>
+          </button>
+          <button class="shot" data-full="assets/img/plf-living.webp" data-caption="1½-storey house · Living room">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/plf-living-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/plf-living-sm.webp" width="800" height="450" alt="Render of a living room with green sofas and a timber ceiling" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Living room</span>
+          </button>
+          <button class="shot" data-full="assets/img/plf-kitchen.webp" data-caption="1½-storey house · Kitchen, option A">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/plf-kitchen-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/plf-kitchen-sm.webp" width="800" height="450" alt="Render of a kitchen with an island and dark cabinets" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Kitchen, option A</span>
+          </button>
+          <button class="shot" data-full="assets/img/plf-kitchen-green.webp" data-caption="1½-storey house · Kitchen, option B">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/plf-kitchen-green-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/plf-kitchen-green-sm.webp" width="800" height="450" alt="Render of the same kitchen with green gloss cabinets" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Kitchen, option B</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <header class="project-head">
+          <p class="project-no">B3</p>
+          <h3>2-storey house with pool</h3>
+          <dl class="project-meta">
+            <div><dt>Type</dt><dd>Two-storey residence</dd></div>
+            <div><dt>Scope</dt><dd>Revit model, custom gate and drainage families, exterior renders</dd></div>
+            <div><dt>Software</dt><dd>Revit, Twinmotion</dd></div>
+          </dl>
+        </header>
+        <a class="to-model" href="#houses" data-house="pool">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20 7.4v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></svg>
+          <span>Open this house as a 3D model</span>
+        </a>
+        <div class="gallery g-two" data-stagger>
+          <button class="shot" data-full="assets/img/pool-deck.webp" data-caption="2-storey house with pool · Pool deck">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/pool-deck-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/pool-deck-sm.webp" width="800" height="450" alt="Render of a mosaic-tiled swimming pool beside a house" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Pool deck</span>
+          </button>
+          <button class="shot" data-full="assets/img/pool-site.webp" data-caption="2-storey house with pool · Site and boundary fence">
+            <span class="shot-view">
+              <img class="shot-line" src="assets/img/pool-site-line.webp" width="800" height="450" alt="" loading="lazy">
+              <span class="shot-wipe"><img class="shot-real" src="assets/img/pool-site-sm.webp" width="800" height="450" alt="Render of the site showing the boundary fence, lawn and pool" loading="lazy"></span>
+              <span class="shot-scan"></span>
+            </span>
+            <span class="shot-label">Site and boundary</span>
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3D MODEL -->
+  <section class="model" id="model" data-sheet="A-300" data-tone="dark">
+    <div class="model-stage" id="modelStage">
+      <div class="wrap">
+        <div class="sheet-head on-dark draw">
+          <span class="bubble">C</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet A-300</span>
+        </div>
+        <div class="sheet-title">
+          <h2 data-split>Walk around the models.</h2>
+          <p class="reveal">These are not pictures. They are my <span class="hl">Revit models</span>, exported for the browser. Each one opens as a floor plan, then <span class="hl">rises into 3D</span>. <span class="hint-hover">Drag to turn it, then lift the roof off.</span><span class="hint-touch">Swipe sideways to turn it, then lift the roof off.</span></p>
+        </div>
+
+        <div class="mv-tabs reveal" id="houses" role="group" aria-label="Choose a house">
+          <button class="mv-tab" data-house="kami" aria-pressed="true"><span class="mono" translate="no">C1</span>Kami House</button>
+          <button class="mv-tab" data-house="plf" aria-pressed="false"><span class="mono" translate="no">C2</span>1½-storey house</button>
+          <button class="mv-tab" data-house="pool" aria-pressed="false"><span class="mono" translate="no">C3</span>2-storey house with pool</button>
+        </div>
+
+        <div class="mv-frame reveal" id="mvFrame">
+          <span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span>
+
+          <div class="mv-canvas">
+            <model-viewer id="mv" alt="3D model of Kami House, a two-storey residence"
+              camera-controls disable-zoom disable-pan touch-action="pan-y" interaction-prompt="none"
+              camera-orbit="-38deg 62deg 105%" min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 88deg auto"
+              field-of-view="14deg" min-field-of-view="4deg" max-field-of-view="30deg" interpolation-decay="140" shadow-intensity="1.1" shadow-softness="0.9"
+              exposure="1.15" tone-mapping="neutral" loading="eager"></model-viewer>
+
+            <div class="mv-poster" id="mvPoster" aria-hidden="true">
+              <picture>
+                <source id="mvPosterSmall" media="(max-width: 720px)" srcset="assets/img/kami-house-plan-m.webp">
+                <img id="mvPosterImg" src="assets/img/kami-house-plan.webp" alt="" width="1600" height="900" loading="lazy">
+              </picture>
+              <span class="mv-scan"></span>
+            </div>
+
+            <!-- Controls sit on the view. They rest dim and light up when used. -->
+            <div class="mv-hud" id="mvHud">
+              <div class="mv-view mv-fade">
+                <button class="mv-btn mv-ico" data-view="iso" aria-pressed="true" aria-label="Perspective view" title="Perspective view">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 10v9h11v-9"/></svg>
+                </button>
+                <div class="vc-wrap" role="group" aria-label="View cube. Click a face to look from that side, or drag it to turn the model." data-lenis-prevent>
+                  <button class="vc-arrow vc-up" id="mvTiltUp" aria-label="Turn up to the plan view" title="Up to the plan view"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2 11 10H1z"/></svg></button>
+                  <button class="vc-arrow vc-left" id="mvTurnLeft" aria-label="Quarter turn to the side on the left" title="Quarter turn left"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6 10 1v10z"/></svg></button>
+                  <div class="vc"><div class="vc-cube" id="mvCubeBox"></div></div>
+                  <button class="vc-arrow vc-right" id="mvTurnRight" aria-label="Quarter turn to the side on the right" title="Quarter turn right"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M10 6 2 1v10z"/></svg></button>
+                  <button class="vc-arrow vc-down" id="mvTiltDown" aria-label="Turn down to the side view" title="Down to the side view"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 10 1 2h10z"/></svg></button>
+                </div>
+                <p class="mv-readout mono" id="mvReadout" aria-hidden="true" translate="no"></p>
+              </div>
+
+              <div class="mv-side mv-side-l mv-fade">
+                <button class="mv-arrow" id="mvPrev" aria-label="Previous house">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>
+                </button>
+                <span class="mv-side-name mono" id="mvPrevName" aria-hidden="true"></span>
+              </div>
+              <div class="mv-side mv-side-r mv-fade">
+                <button class="mv-arrow" id="mvNext" aria-label="Next house">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg>
+                </button>
+                <span class="mv-side-name mono" id="mvNextName" aria-hidden="true"></span>
+              </div>
+
+              <div class="mv-dock">
+                <div class="mv-group mv-fade" id="mvLayers" role="group" aria-label="Show or hide parts of the building"></div>
+                <div class="mv-group mv-tools mv-fade" role="group" aria-label="Viewer controls">
+                  <label class="mv-zoom" title="Zoom">
+                    <span class="sr-only">Zoom</span>
+                    <span aria-hidden="true">&minus;</span>
+                    <input type="range" id="mvZoom" min="0" max="100" step="1" value="38">
+                    <span aria-hidden="true">+</span>
+                  </label>
+                  <button class="mv-btn" id="mvSpin" aria-pressed="false" aria-label="Spin" title="Spin the model">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg><span class="mv-lbl">Spin</span>
+                  </button>
+                  <button class="mv-btn" id="mvReplay" aria-label="Plan to 3D" title="Play the floor plan rising into 3D">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13 4 17l8 4 8-4z"/><path d="M12 3v7"/><path d="m8.5 6.5 3.5-3.5 3.5 3.5"/></svg><span class="mv-lbl">Plan to 3D</span>
+                  </button>
+                  <button class="mv-btn mv-ico" id="mvFull" aria-label="Full screen" title="Full screen">
+                    <svg class="ico-in" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+                    <svg class="ico-out" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="mv-status mono" id="mvStatus" role="status">Floor plan first, then the model</p>
+        </div>
+
+        <dl class="mv-facts draw" data-stagger id="mvFacts">
+          <div><dt>450</dt><dd>Revit elements you are looking at</dd></div>
+          <div><dt>3 levels</dt><dd>Ground floor, first floor and roof</dd></div>
+          <div><dt>24&nbsp;×&nbsp;14&nbsp;m</dt><dd>Plot modelled with the house</dd></div>
+          <div><dt>0.6&nbsp;MB</dt><dd>Web model, from a 70&nbsp;MB Revit file</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sheet" id="process" data-sheet="A-400">
+    <div class="wrap">
+      <div class="sheet-head draw">
+        <span class="bubble">D</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet A-400</span>
+      </div>
+      <div class="sheet-title">
+        <h2 data-split>How a project runs.</h2>
+        <p class="reveal">Four steps, and you <span class="hl">see the model at every one</span> of them.</p>
+      </div>
+      <ol class="steps draw" data-stagger>
+        <li><span class="step-bubble">1</span><h3>Brief</h3><p>You send drawings, sketches or an existing model. I reply with the scope, a timeline and a quote.</p></li>
+        <li><span class="step-bubble">2</span><h3>Model</h3><p>I build the model and share progress views early, while changes are still cheap.</p></li>
+        <li><span class="step-bubble">3</span><h3>Review</h3><p>You mark up, I revise. Gaps and conflicts get fixed in the model, not on site.</p></li>
+        <li><span class="step-bubble">4</span><h3>Handover</h3><p>Native files, PDFs and renders, named and organised so your team can pick them up.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sheet sheet-alt" id="about" data-sheet="A-500">
+    <div class="wrap">
+      <div class="sheet-head draw">
+        <span class="bubble">E</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet A-500</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <h2 data-split>I model the way things actually get built.</h2>
+          <p class="reveal">I’m a BIM Executive at a major Malaysian infrastructure contractor, where I produce and coordinate <span class="hl">models and drawings across disciplines</span> and keep drawing control tight.</p>
+          <p class="reveal">I come from the construction side, not the software side. That means I think about <span class="hl">how a wall meets a slab on site</span>, not only how it looks on screen. I also enjoy the visual side, which is why renders and walkthroughs are part of what I offer.</p>
+          <p class="reveal">Outside my day job I take on modelling, family-building and visualisation work for <span class="hl">homeowners, designers and contractors</span>.</p>
+        </div>
+        <dl class="titleblock draw" data-stagger>
+          <div class="l"><dt>Role</dt><dd>BIM Executive</dd></div>
+          <div><dt>Based in</dt><dd>Malaysia, working remotely</dd></div>
+          <div class="span"><dt>Certificates</dt><dd>BSI · BIM Fundamentals, 2025<br>BSI · BIM ISO&nbsp;19650 Part 2: Project Delivery Phase, 2025<br>Autodesk ATC · Revit Basic to Advanced (Architecture, Structure, Navisworks), 2025<br>Autodesk ATC · Civil&nbsp;3D Essential and Advanced<br>Autodesk ATC · InfraWorks Essential</dd></div>
+          <div class="l"><dt>Languages</dt><dd>English, Bahasa Melayu, Mandarin</dd></div>
+          <div><dt>Also uses</dt><dd>Autodesk Construction Cloud, Power BI, Blender</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" data-sheet="A-600" data-tone="dark">
+    <div class="contact-bg" id="contactBg" aria-hidden="true"></div>
+    <div class="wrap contact-inner">
+      <div class="sheet-head on-dark draw">
+        <span class="bubble">F</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet A-600</span>
+      </div>
+      <h2 data-split>Got drawings? Let’s <span class="mark">model</span> them.</h2>
+      <p class="contact-lede reveal">Tell me what the project is, which drawings you already have, what you need back, and your deadline. I’ll reply with <span class="hl">a scope and a quote</span>.</p>
+      <div class="contact-row reveal">
+        <a class="btn btn-solid btn-lg" data-magnet href="mailto:syamimzikrie@gmail.com?subject=Project%20enquiry&amp;body=Hi%20Syamim%2C%0D%0A%0D%0AProject%3A%0D%0ADrawings%20I%20already%20have%3A%0D%0AWhat%20I%20need%20back%3A%0D%0ADeadline%3A%0D%0A%0D%0AThanks%2C%0D%0A">Email me your drawings <span class="arrow go" aria-hidden="true">→</span></a>
+        <button class="btn btn-ghost btn-lg" data-magnet id="copyBtn" data-email="syamimzikrie@gmail.com">Copy my email address</button>
+        <span class="sr-only" id="copyStatus" role="status"></span>
+      </div>
+      <p class="contact-note mono reveal">One click opens your email app with the questions already written in.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" data-tone="dark">
+  <div class="wrap">
+    <dl class="tb">
+      <div class="tb-wide"><dt>Project</dt><dd>Sherlock · BIM service</dd></div>
+      <div><dt>Drawn</dt><dd>S. Zikrie</dd></div>
+      <div><dt>Date</dt><dd id="year">2026</dd></div>
+      <div><dt>Scale</dt><dd>NTS</dd></div>
+      <div><dt>Sheet</dt><dd>A-600</dd></div>
+      <div><dt>Rev</dt><dd>02</dd></div>
+    </dl>
+    <nav class="foot-links" aria-label="More from Sherlock">
+      <a href="index.html"><span aria-hidden="true">←</span> Sherlock home</a>
+      <a href="index.html#svc-design">Graphic &amp; brand design</a>
+      <a href="index.html#svc-video">Video editing</a>
+      <a href="index.html#svc-web">Website design</a>
+      <a href="index.html#svc-3d">3D rendering &amp; animation</a>
+      <a href="index.html#svc-homes">Sherlock Homes</a>
+    </nav>
+    <p class="credits">Typefaces: Archivo, Geist, Geist Mono and Rubik Iso (Google Fonts). Facade photo in the contact section from Lummi. Software icons from Simple Icons; product names and logos belong to their owners. Smooth scrolling by Lenis. 3D viewer: Google model-viewer. All renders are my own work.</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer" data-lenis-prevent>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">←</button>
+  <figure>
+    <img id="lbImg" alt="" width="1600" height="900">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">→</button>
+</dialog>
+
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
