@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House Design &amp; Floor Plans in Malaysia | Sherlock Homes</title>
+<meta name="description" content="House design and floor plans in Malaysia by Sherlock Homes. Send your plot size, rooms and budget, and see your house in 3D before anything is built.">
+<!-- ADDRESS: when the site moves, replace https://sherlock-studio.netlify.app/ in index.html, bim.html, house-design.html, robots.txt and sitemap.xml -->
+<link rel="canonical" href="https://sherlock-studio.netlify.app/house-design">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="Sherlock Studio">
+<meta property="og:title" content="House Design &amp; Floor Plans in Malaysia | Sherlock Homes">
+<meta property="og:description" content="House design and floor plans in Malaysia by Sherlock Homes. Send your plot size, rooms and budget, and see your house in 3D before anything is built.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sherlock-studio.netlify.app/house-design">
+<meta property="og:image" content="https://sherlock-studio.netlify.app/assets/img/share-homes.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exterior render of a one-and-a-half-storey house">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" id="themeColor" content="#0a0c11">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Geist:wght@300..700&family=Geist+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://sherlock-studio.netlify.app/#sherlock",
+   "name": "Sherlock",
+   "alternateName": "Sherlock Studio",
+   "url": "https://sherlock-studio.netlify.app/",
+   "logo": "https://sherlock-studio.netlify.app/assets/logos/sherlock-icon-512.png"
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://sherlock-studio.netlify.app/#sherlock-homes",
+   "name": "Sherlock Homes",
+   "url": "https://sherlock-studio.netlify.app/house-design",
+   "logo": "https://sherlock-studio.netlify.app/assets/logos/sherlock-homes.webp",
+   "parentOrganization": {
+    "@id": "https://sherlock-studio.netlify.app/#sherlock"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://sherlock-studio.netlify.app/house-design#service",
+   "name": "House design and floor plans",
+   "serviceType": "House design",
+   "url": "https://sherlock-studio.netlify.app/house-design",
+   "image": "https://sherlock-studio.netlify.app/assets/img/share-homes.jpg",
+   "description": "Floor plans, room layouts and exterior design for new homes, with a 3D model of the house.",
+   "provider": {
+    "@id": "https://sherlock-studio.netlify.app/#sherlock-homes"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Malaysia"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Sherlock",
+     "item": "https://sherlock-studio.netlify.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "House design",
+     "item": "https://sherlock-studio.netlify.app/house-design"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#top">Skip to content</a>
+
+<!-- CAD crosshair that follows the pointer across the whole page -->
+<div class="cursor" id="cursor" aria-hidden="true" translate="no">
+  <span class="ch-x"></span><span class="ch-y"></span>
+  <span class="ch-readout" id="chReadout"></span>
+</div>
+
+<!-- Scroll ruler with one tick per sheet -->
+<aside class="ruler" id="ruler" aria-hidden="true">
+  <span class="ruler-line"></span>
+  <span class="ruler-fill"></span>
+  <span class="ruler-mark"></span>
+  <span class="ruler-read" id="rulerRead">000%</span>
+</aside>
+
+<header class="nav" id="nav">
+  <!-- LOGO: to swap in your own, replace this <svg> (and the copies in bim.html and the two icon lines in <head>) -->
+  <div class="brand-set">
+  <a class="brand" href="index.html" aria-label="Sherlock, home page">
+    <svg class="brand-logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="13.5" cy="13.5" r="9" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M20.4 20.4 28 28" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><path d="M8.7 12.3a5 5 0 0 1 3.6-3.6" fill="none" stroke="#ff4d1c" stroke-width="2.2" stroke-linecap="round"/></svg>
+    <span class="brand-word" translate="no">Sherlock</span>
+  </a>
+  <a class="brand-sub" href="#top" aria-label="Sherlock Homes, top of this page" translate="no">/ Homes</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <nav class="nav-links" id="navLinks" aria-label="Sections">
+    <a href="#get">What you get</a>
+    <a href="#houses">Houses</a>
+    <a href="#process">Process</a>
+    <a href="#questions">Questions</a>
+    <a class="nav-cta" href="#contact">Start a house</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero" data-tone="dark">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="blob blob-c"></span>
+      <span class="grain"></span>
+    </div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy" id="heroCopy">
+        <p class="eyebrow rise" style="--d:0"><span class="dot"></span>Sherlock Homes · House design · Malaysia</p>
+        <h1 data-split>House design and floor plans, seen in <span class="mark">3D</span> before you build.</h1>
+        <p class="lede rise" style="--d:4">Sherlock Homes designs houses in Malaysia. Tell us about <span class="hl">your plot, your budget and how you live</span>. You get <span class="hl">a floor plan and a house design</span> you can look at, question and change before anything is built.</p>
+        <div class="cta-row rise" style="--d:5">
+          <a class="btn btn-solid" data-magnet href="mailto:syamimzikrie@gmail.com?subject=Sherlock%20Homes%20enquiry&amp;body=Hi%20Sherlock%20Homes%2C%0D%0A%0D%0APlot%20size%20and%20location%3A%0D%0ARooms%20I%20need%3A%0D%0ABudget%3A%0D%0AWhen%20I%20want%20to%20build%3A%0D%0A%0D%0AThanks%2C%0D%0A">Ask about a house</a>
+          <a class="btn btn-ghost" data-magnet href="#houses">See the houses <span class="arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <figure class="viewport rise" style="--d:3">
+        <span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span>
+        <div class="viewport-img"><img id="heroImg" src="assets/img/plf-exterior.webp" width="1600" height="900" fetchpriority="high" alt="Exterior render of a one-and-a-half-storey house with a covered porch"></div>
+        <figcaption>
+          <span>1½-storey house</span>
+          <span class="mono">Render from the 3D model</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHAT YOU GET -->
+  <section class="sheet" id="get" data-sheet="H-100">
+    <div class="wrap">
+      <div class="sheet-head draw">
+        <span class="bubble">A</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet H-100</span>
+      </div>
+      <div class="sheet-title">
+        <h2 data-split>What you get.</h2>
+        <p class="reveal">Four things, all of them the <span class="hl">same house</span>, so the plan and the picture always agree.</p>
+      </div>
+      <dl class="qa">
+        <div class="reveal"><dt>Floor plans</dt><dd>Room layouts for every level, drawn around how you live and what fits on your plot.</dd></div>
+        <div class="reveal"><dt>Exterior design</dt><dd>The roof, the porch, the windows and the facade, so you know what the house looks like from the road.</dd></div>
+        <div class="reveal"><dt>A 3D model of the house</dt><dd>Look around it, room by room, instead of guessing from lines on paper.</dd></div>
+        <div class="reveal"><dt>Changes on the plan</dt><dd>Move a wall or swap two rooms while it is still a drawing and not a building site.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- HOUSES -->
+  <section class="sheet feature" id="houses" data-sheet="H-200" data-tone="dark">
+    <div class="wrap">
+      <div class="sheet-head on-dark draw">
+        <span class="bubble">B</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet H-200</span>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-copy">
+          <h2 data-split>Three houses, from floor plan to 3D.</h2>
+          <p class="reveal">Personal residential projects, each modelled in Revit: <span class="hl">a 1½-storey house, a two-storey house and a two-storey house with a pool</span>. Open them in your browser, watch the floor plan rise into 3D, lift the roof off and look inside.</p>
+          <div class="cta-row reveal">
+            <a class="btn btn-solid" data-magnet href="bim.html#houses">Walk around the houses <span class="arrow go" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" data-magnet href="bim.html#work">See the renders</a>
+          </div>
+        </div>
+        <div class="feature-shots reveal">
+          <a class="feature-shot" href="bim.html#houses"><img src="assets/img/kami-house-plan.webp" alt="Ground floor plan of Kami House, a two-storey house" width="1600" height="900" loading="lazy"><span>Kami House, floor plan</span></a>
+          <a class="feature-shot" href="bim.html#work"><img src="assets/img/plf-living-sm.webp" alt="Render of the living room in a one-and-a-half-storey house" width="800" height="450" loading="lazy"><span>1½-storey, living room</span></a>
+          <a class="feature-shot" href="bim.html#work"><img src="assets/img/pool-deck-sm.webp" alt="Render of the pool beside a two-storey house" width="800" height="450" loading="lazy"><span>2-storey with pool</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sheet" id="process" data-sheet="H-300">
+    <div class="wrap">
+      <div class="sheet-head draw">
+        <span class="bubble">C</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet H-300</span>
+      </div>
+      <div class="sheet-title">
+        <h2 data-split>From plot to plan.</h2>
+        <p class="reveal">Four steps, and you <span class="hl">see the house at each one</span>.</p>
+      </div>
+      <ol class="steps draw" data-stagger>
+        <li><span class="step-bubble">1</span><h3>Brief</h3><p>You send the plot size, the rooms you need, your budget and your timing.</p></li>
+        <li><span class="step-bubble">2</span><h3>Quote</h3><p>You get the scope, a timeline and a price in writing before any work starts.</p></li>
+        <li><span class="step-bubble">3</span><h3>Design</h3><p>The floor plan comes first, then the house in 3D. You mark it up and it gets changed.</p></li>
+        <li><span class="step-bubble">4</span><h3>Handover</h3><p>Final plans and images, named and organised, in the formats you asked for.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- QUESTIONS -->
+  <section class="sheet sheet-alt" id="questions" data-sheet="H-400">
+    <div class="wrap">
+      <div class="sheet-head draw">
+        <span class="bubble">D</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet H-400</span>
+      </div>
+      <div class="sheet-title">
+        <h2 data-split>Questions people ask.</h2>
+        <p class="reveal" lang="ms">Cari khidmat reka bentuk rumah atau pelan rumah? Anda boleh tulis kepada kami dalam Bahasa Melayu.</p>
+      </div>
+      <dl class="qa">
+        <div class="reveal"><dt>What do I need to send first?</dt><dd>The plot size and location, the rooms you need, your budget and when you want to build. A sketch, a photo of the land or a plan you already like all help, but none of them is required.</dd></div>
+        <div class="reveal"><dt>Can I see the house in 3D?</dt><dd>Yes. You get a 3D model of the house you can look around, so you can check the rooms and the outside before anything is built.</dd></div>
+        <div class="reveal"><dt>Can I change the design?</dt><dd>Yes. Drafts are shared early so that changes happen on the plan, while they are still cheap.</dd></div>
+        <div class="reveal"><dt>How much does a house design cost?</dt><dd>It depends on the size of the house and how much you need drawn. You get the scope, a timeline and a price in writing before any work starts.</dd></div>
+        <div class="reveal"><dt>Which languages can we use?</dt><dd>English or Bahasa Melayu, with working Mandarin.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact contact-studio" id="contact" data-sheet="H-500" data-tone="dark">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="blob blob-b"></span>
+      <span class="blob blob-a"></span>
+      <span class="grain"></span>
+    </div>
+    <div class="wrap contact-inner">
+      <div class="sheet-head on-dark draw">
+        <span class="bubble">E</span><span class="gridline"></span><span class="sheet-no" translate="no">Sheet H-500</span>
+      </div>
+      <h2 data-split>Got a plot? Let’s <span class="mark">plan</span> it.</h2>
+      <p class="contact-lede reveal">Send the plot size, the rooms you need, your budget and when you want to build. You will get <span class="hl">a scope and a quote</span> in reply.</p>
+      <div class="contact-row reveal">
+        <a class="btn btn-solid btn-lg" data-magnet href="mailto:syamimzikrie@gmail.com?subject=Sherlock%20Homes%20enquiry&amp;body=Hi%20Sherlock%20Homes%2C%0D%0A%0D%0APlot%20size%20and%20location%3A%0D%0ARooms%20I%20need%3A%0D%0ABudget%3A%0D%0AWhen%20I%20want%20to%20build%3A%0D%0A%0D%0AThanks%2C%0D%0A">Email us your brief <span class="arrow go" aria-hidden="true">→</span></a>
+        <button class="btn btn-ghost btn-lg" data-magnet id="copyBtn" data-email="syamimzikrie@gmail.com">Copy our email address</button>
+        <span class="sr-only" id="copyStatus" role="status"></span>
+      </div>
+      <p class="contact-note mono reveal">One click opens your email app with the questions already written in.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" data-tone="dark">
+  <div class="wrap">
+    <dl class="tb">
+      <div class="tb-wide"><dt>Project</dt><dd>Sherlock Homes · House design</dd></div>
+      <div><dt>Drawn</dt><dd>S. Zikrie</dd></div>
+      <div><dt>Date</dt><dd id="year">2026</dd></div>
+      <div><dt>Scale</dt><dd>NTS</dd></div>
+      <div><dt>Sheet</dt><dd>H-500</dd></div>
+      <div><dt>Rev</dt><dd>01</dd></div>
+    </dl>
+    <nav class="foot-links" aria-label="Pages">
+      <a href="index.html"><span aria-hidden="true">←</span> Sherlock home</a>
+      <a href="bim.html">BIM and Revit modelling</a>
+      <a href="index.html#svc-3d">3D rendering &amp; animation</a>
+      <a href="index.html#services">All services</a>
+    </nav>
+    <p class="credits">Typefaces: Archivo, Geist and Geist Mono (Google Fonts). Smooth scrolling by Lenis. All renders shown are the studio’s own work.</p>
+  </div>
+</footer>
+
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

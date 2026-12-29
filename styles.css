@@ -1046,3 +1046,10 @@ model-viewer:active { cursor: grabbing; }
   .logo-tile p { flex-direction: column; gap: 2px; padding: 10px; }
   .logo-tile b { font-size: 1rem; }
 }
+
+/* Short facts and questions on the house design page */
+.qa { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 6vw, 88px); }
+.qa > div { padding: 22px 0 26px; border-top: 1px solid var(--line); }
+.qa dt { font-family: var(--display); font-stretch: 108%; font-weight: 600; font-size: 1.25rem; line-height: 1.2; letter-spacing: -.015em; }
+.qa dd { margin-top: 8px; max-width: 56ch; color: var(--ink-2); }
+@media (max-width: 760px) { .qa { grid-template-columns: minmax(0, 1fr); } }

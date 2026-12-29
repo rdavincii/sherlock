@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rdavincii.github.io/sherlock/sitemap.xml
+Sitemap: https://sherlock-studio.netlify.app/sitemap.xml
